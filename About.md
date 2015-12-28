@@ -12,9 +12,10 @@ Adds value to the first order of the list
 Adds value to the last order of the list
 
 # addBetween();
-Adds value to the where if we wanted to place? in the list
-*Example 
-addBetween(45,3); //The node value of 45, add 3. place
+Adds value to the where if we wanted to place? in the list 
+
+**Example** 
+`addBetween(45,3);` //The node value of 45, add 3. place
  
 # deleteHead();
 This method deletes value to the first order of the list
